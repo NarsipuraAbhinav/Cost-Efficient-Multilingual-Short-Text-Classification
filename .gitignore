@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+cache/
+sib_log.txt
+files.zip
+*.part
+.env

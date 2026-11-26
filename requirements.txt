@@ -1,0 +1,10 @@
+torch
+transformers
+sentence-transformers
+datasets
+sentencepiece
+sacremoses
+scikit-learn
+scipy
+pandas
+matplotlib
